@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.Rightsy">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+
+    <application
+        android:allowBackup="true"
+        android:usesCleartextTraffic="true"
+
+
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/icon"
+        android:label="Rightsy"
+        android:roundIcon="@drawable/icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Health"
+        android:networkSecurityConfig="@xml/network_security_config"
+
+        tools:targetApi="31">
+        <activity
+            android:name="com.example.Rightsy.WebGovActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.GovActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.ScoreActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.QuizResultActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.Weekly_Test"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.MissingActivity2"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.ZumbleWordsActivity2"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.SudkhoActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.CartBuyMedicineActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.Weekly_Analysis"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.SRT_Quizes"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.Car_Web"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.LabTextBookActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.CartLabActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.LabTestDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.SRT_Quizes"
+            android:exported="false"
+            tools:ignore="DuplicateActivity" />
+<!--        <activity-->
+<!--            android:name=".BookAppointmentActivity"-->
+<!--            android:exported="false" />-->
+        <activity
+            android:name="com.example.Rightsy.DetectiveWeb"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.Brain_Teasure"
+            android:exported="false" />
+        <activity
+            android:name="com.example.Rightsy.HomeActivity"
+            android:exported="true" />
+        <activity
+            android:name="com.example.Rightsy.RegisterActivity"
+            android:exported="true" />
+        <activity
+            android:name="com.example.Rightsy.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
